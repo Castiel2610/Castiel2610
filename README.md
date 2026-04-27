@@ -1,4 +1,4 @@
-### Oi, sou José Renato 👋
+### Oi, sou Castiel 👋
 
 Desenvolvedor front-end focado em JavaScript e Node.js.
 Cursando Sistemas de Informação (5º semestre) · Formado em inglês pela Yelt Cursos e Idiomas.
