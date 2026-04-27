@@ -1,16 +1,23 @@
-## Hi there 👋
+### Oi, sou José Renato 👋
 
-<!--
-**Castiel2610/Castiel2610** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Desenvolvedor front-end focado em JavaScript e Node.js.
+Cursando Sistemas de Informação (5º semestre) · Formado em inglês pela Yelt Cursos e Idiomas.
 
-Here are some ideas to get you started:
+**O que faço:**
+- Landing pages e sites de vendas
+- Desenvolvimento front-end com JavaScript
+- Soluções back-end simples com Node.js
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Projetos entregues:**
+- Site de vendas para cursos de T.I. (Matrixal)
+- Landing page para cursos de crochê (Essence Crochê)
+- Link tree personalizado
+
+**Stack:**
+`JavaScript` `Node.js` `HTML` `CSS` `Git`
+
+**Idiomas:** Português (nativo) · Inglês
+
+**Disponível para freela?** ✅ Sim!
+📧 joserenatosantosxavier@gmail.com
+💼 linkedin.com/in/seuperfil
